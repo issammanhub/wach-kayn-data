@@ -1,0 +1,63 @@
+{
+  "_comment": "Orange draws offers inside PNGs. Each image path is a fingerprint: a new offer = a new path. Entries are added by OCR (source=ocr) or by hand (source=manual). Fix a wrong OCR result by editing it here and setting source=manual.",
+  "images": {
+    "/var/meditel/storage/images/www.orange.ma/recharges/recharge-internet/reseaux-sociaux-6/100mo1j/3029277-1-fre-FR/100Mo1J.png": {
+      "price_dh": 5,
+      "unlimited_social": false,
+      "details": "100 Mo · valable 1 jour",
+      "source": "manual",
+      "verified_at": "2026-12-18"
+    },
+    "/var/meditel/storage/images/www.orange.ma/recharges/recharge-internet/reseaux-sociaux-6/300mo3j/3029279-1-fre-FR/300Mo3j.png": {
+      "price_dh": 10,
+      "unlimited_social": false,
+      "details": "300 Mo · valable 3 jours",
+      "source": "manual",
+      "verified_at": "2026-12-18"
+    },
+    "/var/meditel/storage/images/media/recharge/etoile-6/20dh/2821274-1-fre-FR/20Dh.png": {
+      "price_dh": 20,
+      "unlimited_social": false,
+      "details": "1 Go · valable 15 jours",
+      "source": "manual",
+      "verified_at": "2026-12-18"
+    },
+    "/var/meditel/storage/images/media/recharge/etoile-6/30dh/2821276-1-fre-FR/30Dh.png": {
+      "price_dh": 30,
+      "unlimited_social": false,
+      "details": "2 Go · valable 30 jours",
+      "note": "the <img alt> wrongly says 'illimites'",
+      "source": "manual",
+      "verified_at": "2026-12-18"
+    },
+    "/var/meditel/storage/images/media/recharge/etoile-6/50dh/2998168-1-fre-FR/50Dh.png": {
+      "price_dh": 50,
+      "unlimited_social": true,
+      "details": "Illimité · 1 Go internet · 1h d'appels · valable 30 jours",
+      "source": "manual",
+      "verified_at": "2026-12-18"
+    },
+    "/var/meditel/storage/images/media/recharge/etoile-6/5dh-promo2/2967675-2-fre-FR/5DH-promo.png": {
+      "price_dh": 5,
+      "unlimited_social": true,
+      "details": "Promo · Illimité (au lieu de 100 Mo) · valable 1 jour",
+      "source": "manual",
+      "verified_at": "2026-12-21"
+    },
+    "/var/meditel/storage/images/www.orange.ma/recharges/recharge-internet/reseaux-sociaux-6/10dh/3001635-2-fre-FR/10DH.png": {
+      "price_dh": 10,
+      "unlimited_social": true,
+      "details": "Promo · Illimité (au lieu de 300 Mo) · valable 3 jours",
+      "note": "OCR read 'illi ite' and wrongly said not unlimited",
+      "source": "manual",
+      "verified_at": "2026-12-21"
+    },
+    "/var/meditel/storage/images/media/recharge/etoile-6/20-dh-illimite/2857158-2-fre-FR/20-DH-illimite.png": {
+      "price_dh": 20,
+      "unlimited_social": true,
+      "details": "Promo · Illimité (au lieu de 1 Go) · valable 15 jours",
+      "source": "manual",
+      "verified_at": "2026-12-21"
+    }
+  }
+}
