@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-26T21:07:07Z",
+  "operators": {
+    "iam": {
+      "id": "iam",
+      "name": "Maroc Telecom (IAM)",
+      "url": "https://www.iam.ma/fr/pass-jawal/pass-6/reseaux-sociaux/116255",
+      "mode": "server",
+      "checked_at": "2026-12-26T21:07:07Z",
+      "ok": false,
+      "error": "HTTP 403 (curl_cffi firefox:403 chrome:403 safari:403 chrome131:403)",
+      "offers": [
+        {
+          "price_dh": 5,
+          "unlimited_social": true,
+          "details": "Illimité Valable : 1 Jour",
+          "source": "text"
+        },
+        {
+          "price_dh": 10,
+          "unlimited_social": true,
+          "details": "Illimité Valable : 3 Jours",
+          "source": "text"
+        },
+        {
+          "price_dh": 20,
+          "unlimited_social": false,
+          "details": "4 Go Valable : 15 Jours",
+          "source": "text"
+        },
+        {
+          "price_dh": 30,
+          "unlimited_social": false,
+          "details": "6 Go Valable : 30 Jours",
+          "source": "text"
+        },
+        {
+          "price_dh": 50,
+          "unlimited_social": true,
+          "details": "1 Heure Illimité Réseaux Sociaux + 1Go Internet Valable : 30 Jours",
+          "source": "text"
+        }
+      ],
+      "client_rules": {
+        "parser": "iam",
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:133.0) Gecko/20100101 Firefox/133.0",
+        "offer_start": "Pass *6",
+        "offer_end": "Recharger",
+        "price_regex": "(\\d+)\\s*DH",
+        "unlimited_keywords": [
+          "illimit",
+          "ilimit"
+        ],
+        "social_keywords": [
+          "reseaux",
+          "sociaux",
+          "social"
+        ],
+        "page_is_social": true,
+        "non_social_unlimited_patterns": [
+          "appels? illimit",
+          "illimit\\w* vers",
+          "illimit\\w* (d.)?appels?",
+          "internet illimit",
+          "illimit\\w* internet",
+          "minutes? illimit",
+          "sms illimit",
+          "illimit\\w* sms"
+        ]
+      },
+      "last_success_at": "2026-12-26T20:37:08Z",
+      "fetched_with": "firefox",
+      "unlimited_prices": [
+        5,
+        10,
+        50
+      ],
+      "needs_review": false
+    },
+    "orange": {
+      "id": "orange",
+      "name": "Orange",
+      "url": "https://www.orange.ma/Recharges/Recharge-Internet/Reseaux-Sociaux-6",
+      "mode": "server",
+      "checked_at": "2026-12-26T21:07:23Z",
+      "ok": true,
+      "error": null,
+      "offers": [
+        {
+          "price_dh": 5,
+          "unlimited_social": true,
+          "details": "Promo · Illimité (au lieu de 100 Mo) · valable 1 jour",
+          "source": "manual",
+          "image": "https://www.orange.ma/var/meditel/storage/images/media/recharge/etoile-6/5dh-promo2/2967675-2-fre-FR/5DH-promo.png"
+        },
+        {
+          "price_dh": 10,
+          "unlimited_social": true,
+          "details": "Promo · Illimité (au lieu de 300 Mo) · valable 3 jours",
+          "source": "manual",
+          "image": "https://www.orange.ma/var/meditel/storage/images/www.orange.ma/recharges/recharge-internet/reseaux-sociaux-6/10dh/3001635-2-fre-FR/10DH.png"
+        },
+        {
+          "price_dh": 20,
+          "unlimited_social": true,
+          "details": "Promo · Illimité (au lieu de 1 Go) · valable 15 jours",
+          "source": "manual",
+          "image": "https://www.orange.ma/var/meditel/storage/images/media/recharge/etoile-6/20-dh-illimite/2857158-2-fre-FR/20-DH-illimite.png"
+        },
+        {
+          "price_dh": 30,
+          "unlimited_social": false,
+          "details": "2 Go · valable 30 jours",
+          "source": "manual",
+          "image": "https://www.orange.ma/var/meditel/storage/images/media/recharge/etoile-6/30dh/2821276-1-fre-FR/30Dh.png"
+        },
+        {
+          "price_dh": 50,
+          "unlimited_social": true,
+          "details": "Illimité · 1 Go internet · 1h d'appels · valable 30 jours",
+          "source": "manual",
+          "image": "https://www.orange.ma/var/meditel/storage/images/media/recharge/etoile-6/50dh/2998168-1-fre-FR/50Dh.png"
+        }
+      ],
+      "last_success_at": "2026-12-26T21:07:23Z",
+      "unlimited_prices": [
+        5,
+        10,
+        20,
+        50
+      ],
+      "needs_review": false
+    },
+    "inwi": {
+      "id": "inwi",
+      "name": "inwi",
+      "url": "https://inwi.ma/fr/particuliers/recharge/promostar/reseaux-sociaux",
+      "mode": "server",
+      "checked_at": "2026-12-26T21:07:23Z",
+      "ok": true,
+      "error": null,
+      "offers": [
+        {
+          "price_dh": 5,
+          "unlimited_social": true,
+          "details": "Illimité réseaux sociaux",
+          "source": "jsonld"
+        },
+        {
+          "price_dh": 10,
+          "unlimited_social": true,
+          "details": "illimité réseaux sociaux",
+          "source": "jsonld"
+        },
+        {
+          "price_dh": 20,
+          "unlimited_social": true,
+          "details": "illimité réseaux sociaux",
+          "source": "jsonld"
+        },
+        {
+          "price_dh": 30,
+          "unlimited_social": false,
+          "details": "2Go réseaux sociaux",
+          "source": "jsonld"
+        },
+        {
+          "price_dh": 50,
+          "unlimited_social": true,
+          "details": "illimité réseaux sociaux + 1 GO internet+ 1h",
+          "source": "jsonld"
+        }
+      ],
+      "last_success_at": "2026-12-26T21:07:23Z",
+      "unlimited_prices": [
+        5,
+        10,
+        20,
+        50
+      ],
+      "needs_review": false
+    }
+  }
+}
